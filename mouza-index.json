@@ -1,1 +1,20 @@
-[{"id": "gonergaon-88", "name": "গনেরগাঁও", "jl": "৮৮", "district": "narsingdi", "upazila": "Narsingdi Sadar", "union": "Silmandi", "file": "mouza-gonergaon-88.json"}]
+[
+ {
+  "id": "gonergaon-88",
+  "name": "গনেরগাঁও",
+  "jl": "৮৮",
+  "district": "narsingdi",
+  "upazila": "Narsingdi Sadar",
+  "union": "Silmandi",
+  "file": "mouza-gonergaon-88.json"
+ },
+ {
+  "id": "kismat-banaidi-89",
+  "name": "কিসমত বানাইদি",
+  "jl": "৮৯",
+  "district": "narsingdi",
+  "upazila": "Narsingdi Sadar",
+  "union": "Silmandi",
+  "file": "mouza-kismat-banaidi-89.json"
+ }
+]
